@@ -1,0 +1,155 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* HEADER */
+.header {
+    background: #111;
+    padding: 20px;
+    color: #fff;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .nav a {
+    color: #ddd;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header .nav a:hover {
+    color: #fff;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #0078ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #005dc7;
+}
+
+/* PROJECTS PAGE */
+.projects-section {
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 60px 20px;
+    background: #f7f7f7;
+    min-height: 100vh;
+}
+
+.contact-section .container {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.contact-section h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.2s ease;
+    background: #fafafa;
+}
+
+.contact-section input:focus,
+.contact-section textarea:focus {
+    border-color: #007bff;
+    background: #fff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.2);
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.send {
+    width: 100%;
+    padding: 14px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.send:hover {
+    background: #0056d4;
+}
+
+/* Success message */
+.success {
+    background: #d4f8d4;
+    color: #1e7e34;
+    padding: 12px 15px;
+    border-left: 4px solid #28a745;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    text-align: center;
+}

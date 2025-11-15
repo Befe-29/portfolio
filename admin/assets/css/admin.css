@@ -1,0 +1,202 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    background: #333;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #ddd;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.sidebar a:hover {
+    background: #444;
+    color: white;
+}
+
+.sidebar .logout {
+    color: #ff6b6b;
+}
+
+/* Content Area */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table th {
+    background: #f0f0f0;
+}
+.project-img{
+    border-radius: 20px;
+    width: 50px;
+}
+
+table img {
+    border-radius: 6px;
+}
+
+
+/* Buttons */
+.btn {
+    padding: 6px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+}
+.add {
+    background: #09e326;
+    color: white;
+}
+
+.edit {
+    background: #0984e3;
+    color: white;
+}
+
+.delete {
+    background: #d63031;
+    color: white;
+}
+/* Login Page */
+.login-container {
+    width: 350px;
+    margin: 120px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-container input {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.login-container button {
+    padding: 12px;
+    background: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #0764b3;
+}
+
+.error {
+    background: #ffdddd;
+    color: #d63031;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+/* Basic dashboard card styles */
+.dashboard-section { margin-bottom: 40px; }
+.dashboard-section h2 { margin-bottom: 20px; }
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    width: calc(33.333% - 20px);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 0.9em;
+    color: #555;
+    flex-grow: 1;
+}
+
+.card .date {
+    font-size: 0.8em;
+    color: #888;
+    margin-top: 10px;
+}
+
+.card .actions {
+    margin-top: 10px;
+}
+
+.card .actions a {
+    text-decoration: none;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+    font-size: 0.8em;
+}
+
+.card .edit { background: #4CAF50; color: #fff; }
+.card .delete { background: #f44336; color: #fff; }
